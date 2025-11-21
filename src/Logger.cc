@@ -52,7 +52,7 @@ void mikulog::Logger::info(const std::string& filename, size_t line, const std::
 {
     va_list ap;
     va_start(ap, fmt);
-    formatAndLog_(LogLevel::value::DEBUG, filename, line, fmt, ap);
+    formatAndLog_(LogLevel::value::INFO, filename, line, fmt, ap);
     va_end(ap);
 }
 
