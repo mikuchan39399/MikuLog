@@ -1,0 +1,2 @@
+/usr/bin/ar qc libMikuLogger.a CMakeFiles/MikuLogger.dir/src/Buffer.cc.o CMakeFiles/MikuLogger.dir/src/LogFormatter.cc.o CMakeFiles/MikuLogger.dir/src/LogLevel.cc.o CMakeFiles/MikuLogger.dir/src/LogMessage.cc.o CMakeFiles/MikuLogger.dir/src/LogSink.cc.o CMakeFiles/MikuLogger.dir/src/Logger.cc.o CMakeFiles/MikuLogger.dir/src/Looper.cc.o CMakeFiles/MikuLogger.dir/src/Util.cc.o
+/usr/bin/ranlib libMikuLogger.a

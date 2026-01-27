@@ -1,0 +1,13 @@
+/usr/local/lib/libMikuLogger.a
+/usr/local/include/logger/LogMessage.h
+/usr/local/include/logger/Logger.h
+/usr/local/include/logger/Buffer.h
+/usr/local/include/logger/Util.h
+/usr/local/include/logger/LogLevel.h
+/usr/local/include/logger/MikuLog.h
+/usr/local/include/logger/LogFormatter.h
+/usr/local/include/logger/LogSink.h
+/usr/local/include/logger/Looper.h
+/usr/local/lib/cmake/MikuLogger/MikuLoggerTargets.cmake
+/usr/local/lib/cmake/MikuLogger/MikuLoggerTargets-noconfig.cmake
+/usr/local/lib/cmake/MikuLogger/MikuLoggerConfig.cmake
